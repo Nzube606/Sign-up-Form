@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Bristle Radiant DEMO VERSION';
+    src: url('BristleRadiantDEMOVERSION.woff2') format('woff2'),
+        url('BristleRadiantDEMOVERSION.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cycha Cockie';
+    src: url('CychaCockie-Regular.woff2') format('woff2'),
+        url('CychaCockie-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
